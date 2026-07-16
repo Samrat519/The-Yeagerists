@@ -1,0 +1,115 @@
+:root {
+  /* Colors */
+  --bg-deep: #06050c;
+  --bg-nebula: radial-gradient(circle at 50% 0%, #150d30 0%, #06050c 70%);
+  --card-bg: rgba(13, 11, 26, 0.7);
+  --card-bg-hover: rgba(22, 19, 44, 0.8);
+  --card-border: rgba(120, 90, 255, 0.2);
+  --card-border-active: rgba(0, 242, 254, 0.6);
+  
+  --text-primary: #e2e8f0;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  
+  /* Neons */
+  --neon-cyan: #00f2fe;
+  --neon-purple: #9d4edd;
+  --neon-emerald: #10b981;
+  --neon-rose: #f43f5e;
+  --neon-amber: #f59e0b;
+  
+  /* Fonts */
+  --font-heading: 'Orbitron', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  
+  /* Layout and sizing */
+  font-family: var(--font-body);
+  color-scheme: dark;
+  background: var(--bg-deep);
+  background-image: var(--bg-nebula);
+  color: var(--text-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #06050c;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a245c;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #41388b;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Glowing Effects */
+.glow-cyan {
+  text-shadow: 0 0 10px rgba(0, 242, 254, 0.5);
+}
+.glow-purple {
+  text-shadow: 0 0 10px rgba(157, 78, 221, 0.5);
+}
+.glow-emerald {
+  text-shadow: 0 0 10px rgba(16, 185, 129, 0.5);
+}
+
+/* Glassmorphism */
+.glass {
+  background: var(--card-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.glass:hover {
+  border-color: rgba(120, 90, 255, 0.35);
+  box-shadow: 0 8px 32px 0 rgba(157, 78, 221, 0.15);
+}
+
+/* Layout helpers */
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Common Text Styling */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  letter-spacing: 0.05em;
+  margin-top: 0;
+}
